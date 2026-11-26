@@ -1,4 +1,4 @@
-# ALP - ActualLearningPog
+# ALP
 
 Basically my first UE project.
 I like to add random things whenever I feel like it.
